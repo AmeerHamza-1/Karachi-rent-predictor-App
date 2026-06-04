@@ -54,7 +54,7 @@ Finding a fair rent in Karachi is hard. Landlords quote prices with no transpare
 | ------------------------- | ----------------------- |
 | **Algorithm**             | Random Forest Regressor |
 | **Library**               | Scikit-Learn            |
-| **Accuracy (R² Score)**   | ~94.5%                  |
+| **Accuracy (R² Score)**   | ~89.5%                  |
 | **Avg Prediction Error**  | PKR 8,692               |
 | **Training Records**      | 400 (80%)               |
 | **Testing Records**       | 100 (20%)               |
