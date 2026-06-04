@@ -1,0 +1,501 @@
+Area,Type,Bedrooms,Bathrooms,Size_Sqft,Rent_PKR
+Clifton,Apartment,3,1,1314,81000
+Clifton,Apartment,5,4,530,42000
+North Nazimabad,Apartment,5,5,508,32500
+Landhi,House,2,2,2813,80500
+DHA,Apartment,4,3,1538,101500
+Nazimabad,Apartment,1,1,796,26000
+Nazimabad,House,1,1,2596,89000
+Saddar,Apartment,5,3,3797,124500
+Nazimabad,Apartment,1,1,3108,90500
+Federal B Area,Apartment,2,1,1956,64500
+Nazimabad,Apartment,3,2,1258,48000
+Clifton,Apartment,5,2,1069,78000
+Federal B Area,Apartment,3,1,1338,54500
+Nazimabad,House,3,1,1264,60500
+Orangi Town,House,2,2,2020,62500
+Korangi,Apartment,3,1,1410,45500
+Landhi,House,5,4,2790,92500
+North Nazimabad,Apartment,5,4,772,42500
+Clifton,Apartment,2,2,2842,160000
+Saddar,House,5,3,2666,115500
+DHA,Apartment,5,3,3548,245000
+Clifton,House,4,2,2258,158000
+Federal B Area,Apartment,5,1,3965,143500
+Landhi,Apartment,2,2,3523,80500
+Landhi,Apartment,5,3,2401,63000
+Nazimabad,House,2,1,1386,61000
+Clifton,Apartment,4,1,3515,222500
+Gulshan-e-Iqbal,Apartment,4,2,1485,64500
+Orangi Town,House,2,1,3320,87500
+Nazimabad,House,5,4,895,47500
+Clifton,House,1,1,2810,193000
+Clifton,Apartment,2,1,528,40000
+Clifton,Apartment,3,3,2388,142500
+Gulshan-e-Iqbal,House,2,2,3707,160000
+Clifton,Apartment,4,3,2134,136500
+DHA,Apartment,1,1,3382,209000
+Clifton,Apartment,2,1,2596,159000
+Saddar,Apartment,3,2,1423,52500
+Clifton,House,5,1,607,63000
+Landhi,Apartment,1,1,1081,27000
+Korangi,Apartment,4,1,1074,37500
+Saddar,House,4,3,2132,89500
+Landhi,House,2,1,1615,48500
+DHA,Apartment,3,1,605,48000
+Landhi,Apartment,1,1,3887,85500
+Orangi Town,Apartment,2,2,891,27000
+Orangi Town,Apartment,5,5,562,27500
+Saddar,House,3,1,3143,121500
+North Nazimabad,House,4,2,3151,144000
+Korangi,House,1,1,2277,72500
+Orangi Town,Apartment,1,1,2472,52500
+Nazimabad,Apartment,2,2,1567,49000
+Landhi,House,5,5,432,31000
+Landhi,House,1,1,1483,40500
+Clifton,Apartment,3,2,2877,170000
+Nazimabad,Apartment,3,3,2401,76500
+DHA,Apartment,4,3,580,43500
+Gulshan-e-Iqbal,House,2,2,2659,124000
+Landhi,Apartment,1,1,3230,82500
+Landhi,Apartment,3,3,2663,64500
+Gulshan-e-Iqbal,Apartment,3,2,3660,150000
+DHA,House,2,1,3131,224500
+Landhi,House,5,2,1369,59500
+Gulshan-e-Iqbal,House,1,1,3416,159500
+Saddar,Apartment,3,1,3625,115000
+Saddar,Apartment,4,2,1217,49000
+Korangi,House,3,1,1313,44500
+North Nazimabad,House,3,2,3940,153500
+Federal B Area,House,5,4,3183,151500
+Landhi,House,1,1,3992,123000
+Gulshan-e-Iqbal,House,1,1,2843,121500
+Nazimabad,House,5,5,873,48000
+Orangi Town,Apartment,3,1,3303,77500
+Landhi,Apartment,3,2,686,27000
+Nazimabad,House,1,1,2477,88500
+Saddar,House,4,3,2670,96500
+Saddar,House,2,2,2063,77000
+DHA,House,3,1,2160,184000
+Orangi Town,House,4,4,2211,72500
+Landhi,House,2,1,1562,50000
+Orangi Town,House,1,1,3155,80000
+North Nazimabad,Apartment,1,1,1402,54500
+Orangi Town,Apartment,4,4,2979,75500
+Saddar,House,4,2,1004,49500
+DHA,Apartment,4,2,1120,87500
+Landhi,House,1,1,3874,101000
+Gulshan-e-Iqbal,House,5,5,2838,132000
+Korangi,House,5,4,1051,51500
+Korangi,House,3,1,3840,127000
+Landhi,House,2,2,2201,61500
+Federal B Area,Apartment,3,2,1709,68000
+Clifton,Apartment,2,1,1968,128000
+North Nazimabad,Apartment,4,4,1755,71000
+Saddar,Apartment,2,2,1995,67000
+Orangi Town,Apartment,5,4,2353,58000
+Nazimabad,House,4,4,2604,112500
+Landhi,Apartment,4,2,1517,46000
+DHA,House,3,3,3181,266500
+Gulshan-e-Iqbal,House,2,1,2013,93500
+DHA,Apartment,4,2,3950,259000
+DHA,House,4,3,1266,109000
+Nazimabad,House,3,2,1433,66000
+Korangi,Apartment,5,1,1833,56500
+Clifton,Apartment,1,1,1216,80500
+Orangi Town,Apartment,2,1,2339,57000
+Orangi Town,Apartment,4,3,3541,84000
+Orangi Town,Apartment,2,2,842,24000
+Federal B Area,House,4,2,711,42000
+North Nazimabad,Apartment,3,3,2859,110500
+Orangi Town,Apartment,3,3,2154,56000
+Clifton,House,1,1,3768,272000
+Saddar,House,4,2,2183,82000
+Landhi,House,5,5,3572,115000
+Saddar,House,3,1,3802,150500
+Federal B Area,House,2,2,2734,113000
+Saddar,House,1,1,3885,129500
+Korangi,Apartment,3,2,1794,50500
+Orangi Town,House,5,1,2516,88500
+Clifton,Apartment,4,4,2674,180000
+Korangi,House,4,1,781,36000
+Saddar,Apartment,3,3,2782,84500
+Landhi,House,4,3,1841,67500
+Federal B Area,House,3,1,894,46500
+Nazimabad,Apartment,5,2,1184,47500
+Korangi,House,5,5,2844,97000
+Clifton,Apartment,3,1,1878,113000
+DHA,Apartment,3,1,623,49000
+Gulshan-e-Iqbal,House,1,1,2751,114000
+Korangi,House,3,1,610,27500
+Korangi,Apartment,1,1,2414,57000
+DHA,Apartment,2,2,748,58500
+Clifton,House,5,5,3638,284500
+Landhi,House,4,4,1617,63000
+Saddar,House,5,5,646,40500
+Clifton,Apartment,2,2,3105,175000
+North Nazimabad,Apartment,5,1,1041,44500
+Korangi,House,3,1,1348,48500
+Federal B Area,House,1,1,1483,63000
+Orangi Town,Apartment,4,1,2630,63500
+Gulshan-e-Iqbal,House,2,1,644,32000
+Federal B Area,House,4,1,2319,106000
+Saddar,House,5,5,2422,98000
+Orangi Town,Apartment,4,3,2872,68500
+Clifton,Apartment,5,5,484,48000
+Federal B Area,Apartment,2,2,2525,88000
+Federal B Area,Apartment,5,4,3000,116500
+Clifton,House,3,2,1765,132000
+Clifton,Apartment,3,2,3241,201500
+Saddar,Apartment,4,1,1688,56500
+Clifton,House,5,1,3093,256500
+Korangi,House,1,1,2523,75500
+Korangi,House,1,1,1493,48000
+Federal B Area,House,4,1,518,37000
+Orangi Town,Apartment,2,2,2656,56000
+Saddar,Apartment,2,1,2290,76500
+Gulshan-e-Iqbal,House,3,3,3289,142000
+Korangi,House,2,2,2657,79500
+North Nazimabad,Apartment,1,1,3564,128500
+Saddar,House,5,3,3760,130000
+Federal B Area,House,2,2,2606,105500
+Nazimabad,House,4,3,3961,146000
+North Nazimabad,House,2,2,578,29000
+Korangi,House,4,2,2428,94000
+Gulshan-e-Iqbal,House,1,1,808,37500
+Korangi,Apartment,2,2,3967,106500
+Gulshan-e-Iqbal,Apartment,4,3,1786,76500
+Saddar,Apartment,3,3,3919,119500
+Nazimabad,House,5,1,2929,112000
+Federal B Area,Apartment,1,1,803,30000
+Clifton,House,2,2,518,40000
+DHA,House,3,2,2164,162000
+Landhi,House,5,2,1096,45000
+Orangi Town,House,5,2,2438,86000
+Gulshan-e-Iqbal,Apartment,4,3,2282,87500
+DHA,House,3,3,2638,196000
+Korangi,House,5,3,3017,116500
+Federal B Area,House,3,1,1975,91500
+Clifton,Apartment,4,3,2754,168500
+Federal B Area,Apartment,4,3,433,26000
+DHA,House,3,1,2886,243000
+North Nazimabad,Apartment,5,3,3176,127000
+Gulshan-e-Iqbal,Apartment,1,1,3630,128500
+Orangi Town,House,2,1,1608,46000
+Saddar,Apartment,2,1,3621,108000
+Nazimabad,House,2,2,3777,154500
+Federal B Area,House,1,1,708,28000
+North Nazimabad,House,5,3,769,51500
+DHA,House,5,1,2262,184000
+Federal B Area,House,3,1,3164,123500
+DHA,House,5,2,3052,227000
+Korangi,House,4,1,972,39000
+DHA,House,4,1,798,71000
+Landhi,Apartment,4,4,1919,57500
+Landhi,House,5,2,2099,77500
+Korangi,House,3,1,3227,103000
+Korangi,House,2,2,806,34000
+Nazimabad,House,1,1,1530,54500
+Clifton,House,1,1,3028,226000
+DHA,Apartment,3,1,915,70500
+North Nazimabad,Apartment,5,2,2801,102000
+North Nazimabad,House,2,1,1535,73500
+Gulshan-e-Iqbal,Apartment,5,3,3670,134000
+DHA,Apartment,1,1,3635,245500
+Orangi Town,House,1,1,1486,37500
+Saddar,Apartment,1,1,2236,69500
+Landhi,Apartment,4,2,2919,71000
+Landhi,House,4,1,649,35500
+Saddar,House,1,1,3317,124500
+Clifton,Apartment,3,3,1007,63000
+Federal B Area,House,4,3,2258,100000
+Saddar,Apartment,1,1,2161,63000
+North Nazimabad,House,3,2,2033,90500
+Clifton,House,4,3,3124,226000
+Gulshan-e-Iqbal,House,1,1,3806,150000
+Saddar,Apartment,3,1,2678,76500
+Landhi,House,1,1,1848,58000
+Saddar,Apartment,3,3,1679,54500
+Orangi Town,Apartment,2,2,1318,36000
+Nazimabad,House,1,1,2751,96000
+Saddar,Apartment,5,3,518,27500
+Federal B Area,House,3,1,1143,58000
+Orangi Town,House,1,1,3435,92500
+DHA,Apartment,5,2,1940,135000
+Nazimabad,Apartment,3,2,3355,105000
+Orangi Town,Apartment,1,1,1044,26000
+DHA,Apartment,3,2,3111,202000
+Orangi Town,House,4,3,1282,49000
+Clifton,House,4,1,1560,130500
+Orangi Town,House,5,3,586,31000
+Orangi Town,Apartment,1,1,1634,40500
+Gulshan-e-Iqbal,House,3,2,891,43500
+Saddar,Apartment,2,2,2581,81500
+Landhi,House,1,1,3929,116000
+Saddar,Apartment,4,1,3931,117500
+Saddar,House,4,3,871,43000
+Nazimabad,Apartment,5,4,3807,133000
+Nazimabad,Apartment,4,1,1396,53000
+Saddar,Apartment,4,3,3454,105000
+Nazimabad,Apartment,1,1,2573,79500
+Nazimabad,House,2,1,821,34000
+North Nazimabad,Apartment,5,2,3513,138500
+Clifton,Apartment,4,4,3490,222500
+Orangi Town,House,5,5,1723,66000
+Nazimabad,Apartment,4,1,2320,80000
+Federal B Area,House,5,1,1841,87500
+Federal B Area,House,4,1,633,37500
+Federal B Area,Apartment,1,1,2295,76500
+DHA,House,5,2,1716,151000
+Landhi,Apartment,1,1,823,23000
+Nazimabad,Apartment,5,2,560,30000
+Korangi,House,5,5,2897,96000
+Nazimabad,House,4,4,3572,137500
+Orangi Town,Apartment,3,1,1750,42000
+Saddar,House,3,3,3888,146000
+Orangi Town,Apartment,3,1,2786,69500
+Nazimabad,House,4,2,2837,120500
+Clifton,House,5,4,3035,248500
+Gulshan-e-Iqbal,Apartment,4,3,474,28000
+Gulshan-e-Iqbal,Apartment,3,2,1186,47500
+Gulshan-e-Iqbal,Apartment,1,1,3858,146000
+Landhi,Apartment,3,3,936,31000
+Gulshan-e-Iqbal,Apartment,2,1,3353,122000
+Saddar,House,2,2,2900,100000
+Korangi,Apartment,5,2,1667,61000
+Korangi,Apartment,3,3,2736,83500
+Korangi,House,4,4,1063,48500
+Orangi Town,Apartment,3,1,3026,72500
+Nazimabad,Apartment,5,1,1567,56500
+Gulshan-e-Iqbal,House,4,2,3803,172000
+North Nazimabad,House,3,1,2099,86000
+Landhi,House,2,2,734,26500
+DHA,House,1,1,3641,259000
+DHA,House,4,2,3508,291000
+Korangi,Apartment,1,1,1448,36500
+Gulshan-e-Iqbal,House,1,1,1373,59000
+DHA,Apartment,4,4,657,49000
+Korangi,Apartment,5,5,1390,51000
+Federal B Area,House,1,1,1385,56500
+Gulshan-e-Iqbal,Apartment,5,3,677,42000
+Landhi,Apartment,4,4,578,26000
+Nazimabad,House,1,1,3629,121500
+North Nazimabad,Apartment,5,3,946,42000
+Landhi,House,2,2,3248,95500
+Gulshan-e-Iqbal,Apartment,1,1,551,21500
+DHA,Apartment,1,1,1670,108500
+Landhi,House,3,1,3485,109000
+Federal B Area,House,1,1,1519,56500
+Nazimabad,House,4,4,1983,82500
+Gulshan-e-Iqbal,House,4,3,3665,169000
+Clifton,House,1,1,2867,229000
+Gulshan-e-Iqbal,House,3,1,727,40000
+Federal B Area,House,4,4,1082,57500
+Nazimabad,House,1,1,2918,118500
+Federal B Area,Apartment,1,1,1888,62500
+Gulshan-e-Iqbal,Apartment,2,2,542,23000
+North Nazimabad,House,3,2,2723,108500
+Gulshan-e-Iqbal,House,3,2,2218,109500
+Orangi Town,Apartment,5,3,2030,55500
+Federal B Area,Apartment,1,1,3413,103500
+Landhi,House,5,1,1472,61500
+Korangi,Apartment,5,3,3242,102500
+Korangi,Apartment,1,1,3893,90000
+Gulshan-e-Iqbal,House,1,1,3135,131000
+Clifton,House,3,1,3315,258000
+Gulshan-e-Iqbal,House,5,2,897,61000
+Gulshan-e-Iqbal,Apartment,4,1,1878,78500
+Nazimabad,House,5,2,2906,131000
+Clifton,House,4,4,2553,193000
+Saddar,Apartment,2,2,3031,83000
+Korangi,House,2,1,3544,122000
+Saddar,Apartment,1,1,1645,46000
+Nazimabad,Apartment,3,3,1563,59500
+Federal B Area,Apartment,5,3,912,45000
+Orangi Town,Apartment,5,2,2824,81000
+Gulshan-e-Iqbal,Apartment,5,5,1782,82500
+Orangi Town,Apartment,1,1,586,16500
+Orangi Town,House,2,2,2931,83500
+Korangi,House,3,2,1403,55000
+Saddar,House,4,1,3220,112000
+Korangi,House,4,4,1235,49000
+Gulshan-e-Iqbal,House,3,3,3925,170000
+Saddar,Apartment,3,3,2700,78000
+North Nazimabad,House,1,1,2241,88500
+Clifton,Apartment,3,2,3939,249000
+North Nazimabad,Apartment,3,3,3353,116000
+Gulshan-e-Iqbal,House,5,4,2442,129500
+Korangi,Apartment,1,1,2470,63000
+North Nazimabad,Apartment,5,3,599,32000
+Korangi,House,3,3,433,25000
+Saddar,Apartment,3,3,1898,65500
+Nazimabad,Apartment,4,1,2735,94500
+Nazimabad,House,1,1,2465,90500
+Landhi,House,5,5,886,39000
+Clifton,House,3,2,2684,220000
+Gulshan-e-Iqbal,Apartment,5,5,2044,86500
+DHA,Apartment,2,2,3693,237500
+Korangi,Apartment,5,5,972,37500
+Orangi Town,House,2,2,2925,85000
+Federal B Area,House,5,5,2580,115500
+Orangi Town,House,4,1,1908,60500
+Clifton,House,5,3,3663,302000
+DHA,House,3,3,3606,310000
+Orangi Town,Apartment,1,1,1098,26000
+Orangi Town,House,2,1,529,21000
+Clifton,Apartment,1,1,1684,101500
+Saddar,Apartment,4,4,3975,132000
+DHA,Apartment,5,2,2697,178500
+Korangi,House,3,1,2282,84500
+Nazimabad,House,3,3,2383,90000
+North Nazimabad,House,5,3,1321,77000
+Federal B Area,House,2,2,1698,71000
+Landhi,House,3,1,2748,89000
+Saddar,House,3,1,1589,58500
+Clifton,House,4,3,3461,260500
+North Nazimabad,House,5,3,962,52000
+Orangi Town,Apartment,2,1,3143,78000
+North Nazimabad,Apartment,1,1,2092,70000
+Korangi,Apartment,2,1,2654,78000
+Gulshan-e-Iqbal,House,4,4,3064,134500
+Federal B Area,House,3,3,642,38000
+Clifton,Apartment,5,1,1117,80000
+Gulshan-e-Iqbal,Apartment,4,4,1163,57500
+Federal B Area,Apartment,1,1,2726,90500
+Nazimabad,House,4,4,949,51500
+Korangi,House,2,1,1754,55000
+Korangi,House,2,1,3417,104000
+Federal B Area,Apartment,2,2,3787,123500
+Nazimabad,Apartment,4,1,1156,51000
+Korangi,House,2,1,1468,49000
+Korangi,House,3,2,2785,97000
+DHA,House,3,3,1367,104000
+Clifton,House,3,1,2060,164000
+Federal B Area,Apartment,3,2,2917,95500
+Gulshan-e-Iqbal,House,2,2,3462,167500
+Nazimabad,House,5,4,3502,144000
+North Nazimabad,Apartment,5,1,2552,99000
+Nazimabad,Apartment,5,1,652,36500
+Landhi,Apartment,5,5,1013,35500
+Landhi,House,1,1,3336,96000
+Clifton,House,1,1,940,71000
+Korangi,Apartment,5,4,3155,98000
+DHA,House,3,1,3454,256500
+Clifton,Apartment,4,3,3268,188500
+DHA,Apartment,4,1,1575,109000
+Gulshan-e-Iqbal,House,3,2,2237,112500
+Saddar,House,1,1,3076,114500
+Clifton,Apartment,5,4,2566,155000
+North Nazimabad,Apartment,1,1,2296,82000
+Landhi,House,5,4,3772,114500
+Korangi,House,2,2,1172,45500
+Clifton,Apartment,4,1,1385,89000
+Clifton,Apartment,4,1,1402,100000
+Saddar,House,2,1,3489,133500
+DHA,Apartment,5,3,1359,107000
+Orangi Town,House,5,5,3564,111500
+Nazimabad,Apartment,3,1,3104,102000
+Saddar,House,3,1,2680,110000
+Gulshan-e-Iqbal,House,5,4,592,47000
+Saddar,House,4,4,1011,46500
+Gulshan-e-Iqbal,House,2,1,1631,81000
+Gulshan-e-Iqbal,House,1,1,2106,93000
+Gulshan-e-Iqbal,House,2,2,1232,57000
+Clifton,House,3,1,2593,204500
+North Nazimabad,Apartment,3,2,3159,116500
+DHA,Apartment,2,1,2363,146000
+Nazimabad,House,1,1,1178,50000
+Clifton,House,2,1,2024,164500
+Landhi,House,3,2,2309,74500
+Nazimabad,House,3,2,2500,107500
+Korangi,Apartment,4,3,1232,41000
+Saddar,Apartment,5,2,3436,103500
+Federal B Area,House,3,1,1203,54500
+Saddar,Apartment,4,3,1454,55500
+Korangi,House,4,2,3401,121000
+Gulshan-e-Iqbal,Apartment,5,4,1153,60000
+Landhi,Apartment,5,1,3836,109500
+DHA,Apartment,4,2,3851,261500
+Clifton,Apartment,1,1,2471,148500
+DHA,House,4,1,427,47000
+Saddar,Apartment,1,1,2594,83000
+DHA,House,2,1,794,67500
+North Nazimabad,Apartment,5,5,1433,66500
+Federal B Area,House,1,1,2063,81000
+North Nazimabad,Apartment,3,3,3791,144500
+DHA,Apartment,4,4,1944,136000
+DHA,Apartment,2,1,2447,171000
+Nazimabad,Apartment,5,1,1341,51500
+Orangi Town,House,3,1,704,29500
+Federal B Area,Apartment,2,2,464,22500
+Orangi Town,Apartment,4,1,1625,43000
+North Nazimabad,House,5,3,1972,101500
+Gulshan-e-Iqbal,Apartment,5,3,619,33500
+North Nazimabad,Apartment,3,3,3549,130000
+Orangi Town,House,3,1,2997,82500
+Korangi,House,2,2,2665,93000
+Saddar,Apartment,5,4,751,38000
+Federal B Area,Apartment,1,1,1497,46500
+Gulshan-e-Iqbal,House,3,2,836,42000
+Federal B Area,House,3,2,818,38500
+Gulshan-e-Iqbal,House,4,4,823,44500
+Nazimabad,Apartment,5,5,3613,118000
+Saddar,Apartment,3,2,1988,68500
+Landhi,Apartment,5,5,1094,41500
+Gulshan-e-Iqbal,Apartment,3,2,1499,61500
+Clifton,Apartment,4,3,2124,133000
+Clifton,House,3,1,3352,256500
+Orangi Town,Apartment,4,1,954,31000
+Saddar,House,5,4,3693,152500
+Korangi,House,4,2,1630,60000
+North Nazimabad,House,3,1,2031,100500
+Federal B Area,House,5,2,1734,81500
+Saddar,House,1,1,2825,108500
+Gulshan-e-Iqbal,Apartment,4,2,2195,94000
+Clifton,House,4,2,2994,219000
+Federal B Area,Apartment,4,4,702,34000
+Orangi Town,House,5,4,2588,83500
+Saddar,Apartment,3,3,3727,114000
+Clifton,Apartment,2,2,1081,72500
+DHA,House,3,2,833,66500
+Federal B Area,Apartment,5,5,2685,101000
+Orangi Town,Apartment,4,3,2002,53500
+Orangi Town,Apartment,3,1,2377,54500
+Saddar,Apartment,1,1,1826,52000
+Korangi,Apartment,5,4,1826,59500
+Korangi,House,3,1,1629,53500
+Clifton,Apartment,3,3,847,61500
+Gulshan-e-Iqbal,Apartment,5,2,2660,101000
+Landhi,House,4,2,3667,112500
+Gulshan-e-Iqbal,Apartment,4,4,519,31500
+North Nazimabad,House,5,4,1992,88000
+North Nazimabad,Apartment,3,3,3712,140500
+Orangi Town,Apartment,5,2,1898,53000
+Korangi,Apartment,3,3,3933,105000
+Nazimabad,House,5,4,2804,109000
+Nazimabad,House,5,2,3733,156500
+Federal B Area,Apartment,2,2,882,32000
+Clifton,Apartment,3,3,979,67500
+Saddar,Apartment,5,4,2132,70000
+Landhi,Apartment,5,2,2405,67000
+Gulshan-e-Iqbal,House,4,1,3945,175000
+DHA,House,2,1,3739,283000
+Landhi,House,4,4,2102,75000
+Korangi,House,2,1,2715,79000
+North Nazimabad,House,1,1,1320,56500
+Gulshan-e-Iqbal,House,5,4,2651,129500
+Orangi Town,Apartment,3,3,3772,97000
+Landhi,Apartment,4,2,2141,56000
+North Nazimabad,House,1,1,1476,60500
+Clifton,House,1,1,1259,99500
+Orangi Town,House,5,4,1079,46000
+North Nazimabad,Apartment,1,1,2580,85000
+Landhi,Apartment,3,3,1598,43500
+Federal B Area,Apartment,2,2,642,29000
+Gulshan-e-Iqbal,Apartment,2,1,3313,117500
+North Nazimabad,House,4,2,2765,128000
+Saddar,House,4,1,2995,122000
+Clifton,House,5,3,3245,271500
+Nazimabad,House,4,3,2783,102500
+Clifton,House,3,1,3659,274000
+North Nazimabad,House,2,2,1499,64500
